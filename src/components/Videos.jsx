@@ -37,22 +37,22 @@ export default function Videos() {
           <div className="vlist">
             <div className="vitem vreel">
               <img className="vcover" src="assets/img/reel-1.jpg" alt="" width="853" height="480" loading="lazy" />
-              <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1602607494683952&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Project showcase" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
+              <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1602607494683952&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Project showcase" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
             <div className="vitem vreel">
               <img className="vcover" src="assets/img/reel-2.jpg" alt="" width="853" height="480" loading="lazy" />
-              <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1679734180157167&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Community tour" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
+              <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1679734180157167&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Community tour" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
             <div className="vitem vreel">
               <img className="vcover" src="assets/img/reel-3.jpg" alt="" width="853" height="480" loading="lazy" />
-              <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1745548686505877&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Lifestyle" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
+              <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1745548686505877&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Lifestyle" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
             <div className="vitem vreel">
               <img className="vcover" src="assets/img/reel-4.jpg" alt="" width="853" height="480" loading="lazy" />
-              <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2157121364876987&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Latest update" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
+              <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2157121364876987&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Latest update" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
             <div className="vlinks">

@@ -34,15 +34,6 @@ export default function Hero() {
             <i />
             Floor-to-ceiling light
           </span>
-          {" "}
-          <div className="timebar" aria-hidden="true">
-            <span>16:00</span>
-            <div className="timebar__track">
-              <b id="timeKnob" />
-            </div>
-            <span>20:30</span>
-            <em id="timeLabel">16:00</em>
-          </div>
         </div>
         {" "}
         <div className="scene" data-level="96" data-name="Private Villas">
