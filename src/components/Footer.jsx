@@ -48,6 +48,32 @@ export default function Footer() {
             </a>
             {" "}
             <p className="muted">Premium real estate solutions in UAE, connecting you to the finest properties and investment opportunities across Dubai and global markets.</p>
+            {" "}
+            <div className="footer__soc">
+              <a href="https://wa.me/971567986455" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+                <svg aria-hidden="true">
+                  <use href="#i-wa" />
+                </svg>
+              </a>
+              {" "}
+              <a href="tel:+971567986455" aria-label="Call +971 56 798 6455">
+                <svg aria-hidden="true">
+                  <use href="#i-phone" />
+                </svg>
+              </a>
+              {" "}
+              <a href="mailto:saipropertiesfzllc@gmail.com" aria-label="Email SAI Properties">
+                <svg aria-hidden="true">
+                  <use href="#i-mail" />
+                </svg>
+              </a>
+              {" "}
+              <a href="https://maps.google.com/?q=AlArif+Shipping+Building+Port+Saeed+Deira+Dubai+UAE" target="_blank" rel="noopener" aria-label="Office on Google Maps">
+                <svg aria-hidden="true">
+                  <use href="#i-pin" />
+                </svg>
+              </a>
+            </div>
           </div>
           {" "}
           <div>
@@ -102,18 +128,43 @@ export default function Footer() {
             <h4>Contact</h4>
             <ul>
               <li>
-                <a href="tel:+971567986455">+971 56 798 6455</a>
+                <a href="tel:+971567986455">
+                  <svg className="fi" aria-hidden="true">
+                    <use href="#i-phone" />
+                  </svg>
+                  +971 56 798 6455
+                </a>
               </li>
               <li>
-                <a href="https://wa.me/971567986455" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="https://wa.me/971567986455" target="_blank" rel="noopener">
+                  <svg className="fi" aria-hidden="true">
+                    <use href="#i-wa" />
+                  </svg>
+                  WhatsApp
+                </a>
               </li>
               <li>
-                <a href="mailto:saipropertiesfzllc@gmail.com">saipropertiesfzllc@gmail.com</a>
+                <a href="mailto:saipropertiesfzllc@gmail.com">
+                  <svg className="fi" aria-hidden="true">
+                    <use href="#i-mail" />
+                  </svg>
+                  saipropertiesfzllc@gmail.com
+                </a>
               </li>
               <li>
-                <a href="https://www.vaikunthan.com/" target="_blank" rel="noopener">K. Vaikunthan's portfolio</a>
+                <a href="https://www.vaikunthan.com/" target="_blank" rel="noopener">
+                  <svg className="fi" aria-hidden="true">
+                    <use href="#i-globe" />
+                  </svg>
+                  K. Vaikunthan's portfolio
+                </a>
               </li>
-              <li>Port Saeed, Deira, Dubai</li>
+              <li>
+                <svg className="fi" aria-hidden="true">
+                  <use href="#i-pin" />
+                </svg>
+                Port Saeed, Deira, Dubai
+              </li>
             </ul>
           </div>
         </div>
