@@ -2103,3 +2103,29 @@ body{--tone:#faf7f2;background-color:var(--tone);transition:background-color 1.1
 .map iframe{filter:none!important}
 .aura i{animation:none!important;will-change:auto}
 .loader__door--l,.loader__door--r{border:0!important}
+
+/* v39 mobile header + hero fit */
+@media (max-width:640px){
+  .nav__in{gap:10px}
+  .nav__logo{gap:10px;min-width:0}
+  .nav__logo svg{width:32px;height:32px;flex:none}
+  .nav__actions{gap:8px;flex:none}
+  .nav__actions .nav__cta,.mast.is-light .nav__actions .nav__cta{min-height:40px;height:40px;padding:0 14px;font-size:10.5px;letter-spacing:.08em;white-space:nowrap}
+  .nav__toggle{flex:none;width:44px;height:44px}
+  .nav__toggle span{left:13px;right:13px}
+  .nav__toggle span:first-child{top:18px}.nav__toggle span:last-child{top:25px}
+  .nav__toggle[aria-expanded=true] span:first-child,.nav__toggle[aria-expanded=true] span:last-child{top:21px}
+  .jtext{left:20px;right:20px;max-width:none}
+  .jtext .eyebrow{font-size:9.5px;letter-spacing:.2em;gap:10px;white-space:nowrap}
+  .jtext .eyebrow::before{width:22px;flex:none}
+  .jtext .lead{font-size:15px;line-height:1.55;text-shadow:0 1px 12px rgba(8,7,6,.7)}
+  .jtext .btn-row{gap:12px;margin-top:24px}
+  .jtext .btn-row .btn{margin-top:0}
+  .jtext .btn-row .btn{min-height:50px}
+  .journey__shade{background:linear-gradient(0deg,rgba(8,7,6,.88) 0%,rgba(8,7,6,.55) 45%,rgba(8,7,6,.1) 70%),linear-gradient(180deg,rgba(8,7,6,.65),transparent 24%)}
+}
+/* small phones: the gold button shows only its calendar icon, its text stays as the accessible name */
+@media (max-width:480px){
+  .nav__actions .nav__cta,.mast.is-light .nav__actions .nav__cta{width:44px;height:44px;min-height:44px;padding:0;justify-content:center;border-radius:50%;font-size:0;gap:0}
+  .nav__actions .nav__cta .ni{width:18px;height:18px}
+}
