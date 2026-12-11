@@ -2253,3 +2253,21 @@ body{--tone:#faf7f2;background-color:var(--tone);transition:background-color 1.1
 .jtext .h-hero,.jtext .h-scene{text-shadow:0 2px 24px rgba(3,6,13,.55),0 1px 3px rgba(3,6,13,.4)}
 .jtext .lead,.jtext .eyebrow{text-shadow:0 1px 14px rgba(3,6,13,.7)}
 .scene img{filter:saturate(1.06) contrast(1.03)}
+
+/* v44 ocean band brand lockup */
+.oband__lock{position:relative;z-index:1;width:100%;display:flex;align-items:center;gap:clamp(10px,1.6vw,22px)}
+.oband__mark{flex:none;width:clamp(30px,5vw,76px);height:auto;aspect-ratio:1;color:#c9a46a;filter:drop-shadow(0 6px 14px rgba(201,164,106,.35))}
+.oband .owater{flex:1;min-width:0;width:auto;height:auto}
+.oband__fz{flex:none;align-self:flex-end;margin-bottom:clamp(4px,1.1vw,16px);font:700 clamp(9px,1.15vw,16px) "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.28em;color:#b08643;white-space:nowrap}
+
+/* v44 Florence: liquid glass waves on the light ground */
+#florence{background:radial-gradient(60% 50% at 0% 10%,rgba(47,139,255,.1),transparent 60%),radial-gradient(50% 45% at 100% 60%,rgba(201,164,106,.16),transparent 60%),linear-gradient(180deg,#f4f7fb,#eef2f6)!important}
+#florence>.wrap{position:relative;z-index:1}
+.ribbon--light{opacity:.55;mix-blend-mode:multiply}
+.ribbon--light .ribbon__b path:nth-child(2){stroke:#ffffff;stroke-width:2.2}
+.ribbon--fl1{top:2%;bottom:auto;height:62%}
+.ribbon--fl2{transform:scaleX(-1);bottom:-2%;height:48%;opacity:.45}
+.ribbon--fl2 .ribbon__a{animation-duration:20s}
+@media (max-width:640px){.ribbon--fl1{height:30%;top:4%}.ribbon--fl2{height:26%}}
+.oband__card{width:min(940px,92vw)!important}
+@media (max-width:640px){.oband__card{width:94vw!important;padding:0 6px!important}}

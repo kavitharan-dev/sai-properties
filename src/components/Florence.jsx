@@ -1,6 +1,32 @@
 export default function Florence() {
   return (
     <section className="florence sec" id="florence" aria-labelledby="flo-h">
+      <svg className="ribbon ribbon--light ribbon--fl1" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <g className="ribbon__a">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170L1440,330C1200,320 1040,460 820,480C580,500 360,420 0,520Z" fill="url(#rbA)" opacity=".5" />
+          <path d="M0,480C260,430 480,380 700,410C920,440 1120,330 1440,290L1440,360C1160,380 960,500 720,500C480,500 280,470 0,540Z" fill="url(#rbB)" />
+        </g>
+        <g className="ribbon__b">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="#2f8bff" strokeWidth="10" opacity=".5" filter="url(#rbGlow)" />
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="url(#rbL)" strokeWidth="1.4" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="#c9a46a" strokeWidth="8" opacity=".35" filter="url(#rbGlow)" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="url(#rbG)" strokeWidth="1.6" />
+        </g>
+      </svg>
+      {" "}
+      <svg className="ribbon ribbon--light ribbon--fl2" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <g className="ribbon__a">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170L1440,330C1200,320 1040,460 820,480C580,500 360,420 0,520Z" fill="url(#rbA)" opacity=".5" />
+          <path d="M0,480C260,430 480,380 700,410C920,440 1120,330 1440,290L1440,360C1160,380 960,500 720,500C480,500 280,470 0,540Z" fill="url(#rbB)" />
+        </g>
+        <g className="ribbon__b">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="#2f8bff" strokeWidth="10" opacity=".5" filter="url(#rbGlow)" />
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="url(#rbL)" strokeWidth="1.4" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="#c9a46a" strokeWidth="8" opacity=".35" filter="url(#rbGlow)" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="url(#rbG)" strokeWidth="1.6" />
+        </g>
+      </svg>
+      {" "}
       <svg className="cv cv--ripple" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 90V50Q90 10 180 50T360 50T540 50T720 50T900 50T1080 50T1260 50T1440 50V90Z" />
       </svg>
