@@ -762,4 +762,10 @@ let rT;
 addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(() => { sizeDust(); layoutRing(); needs = true; }, 120); });
 sizeDust();
 requestAnimationFrame(frame);
+
+/* WhatsApp float: only shows once the footer is on screen */
+const waFloat = document.querySelector('.wa-float'), waFoot = document.querySelector('.footer');
+if (waFloat && waFoot && 'IntersectionObserver' in window) {
+  new IntersectionObserver(es => es.forEach(e => waFloat.classList.toggle('is-on', e.isIntersecting)), { rootMargin: '0px 0px -8% 0px' }).observe(waFoot);
+} else if (waFloat) waFloat.classList.add('is-on');
 }

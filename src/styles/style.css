@@ -2288,3 +2288,29 @@ body{--tone:#faf7f2;background-color:var(--tone);transition:background-color 1.1
 .ribbon--st2 .ribbon__a{animation-duration:19s}
 @media (max-width:640px){.ribbon--st1{height:26%;top:30%}.ribbon--st2{height:22%}}
 .ribbon--deep{opacity:.95;filter:saturate(1.35) brightness(.62)}
+
+/* v46 WhatsApp float only at the footer */
+.wa-float{opacity:0;visibility:hidden;transform:translateY(16px) scale(.9);transition:opacity .35s,transform .45s var(--ease),visibility 0s .45s}
+.wa-float.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .45s var(--ease)}
+.wa-float.is-on:hover{transform:scale(1.08)}
+@media (max-width:640px){
+  .jtext .btn-row{grid-template-columns:1fr 50px;margin-right:0}
+  .jtext[data-step="0"] .btn-row .btn--ghost{display:inline-flex}
+}
+
+/* v46 contact select: keep the small arrow on focus */
+.field select,.field select:focus,#contact .field select,#contact .field select:focus{background-repeat:no-repeat!important;background-size:5px 5px!important;background-position:calc(100% - 22px) 52%,calc(100% - 17px) 52%!important}
+#contact .field select:focus{background-color:rgba(255,255,255,.12)!important;color:#fff}
+
+/* v46 brand band card fits phones */
+@media (max-width:900px){
+  .bb{grid-template-columns:minmax(0,1fr)!important}
+  .bb>*{min-width:0}
+  .bb__img{width:100%;box-sizing:border-box}
+}
+@media (max-width:640px){
+  .bb{padding:18px!important;border-radius:26px}
+  .bb__big{font-size:clamp(34px,11.5vw,60px)!important;letter-spacing:.02em;overflow-wrap:anywhere}
+  .bb__img{padding:6px;border-radius:18px}
+  .bb__img img{max-height:none;border-radius:12px}
+}
