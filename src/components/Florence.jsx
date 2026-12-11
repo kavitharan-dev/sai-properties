@@ -1,0 +1,392 @@
+export default function Florence() {
+  return (
+    <section className="florence sec" id="florence" aria-labelledby="flo-h">
+      <svg className="cv cv--ripple" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 90V50Q90 10 180 50T360 50T540 50T720 50T900 50T1080 50T1260 50T1440 50V90Z" />
+      </svg>
+      {" "}
+      <div className="wrap">
+        <div className="flo__hero">
+          <div className="flo__panels">
+            <button type="button" className="panel p1" data-k="villas" aria-pressed="false">
+              <img src="assets/img/florence-1.webp" alt="Azizi Florence standalone villa on a tree-lined street" loading="lazy" className="is-on" />
+              <img src="assets/img/fl-v-c.webp" alt="" aria-hidden="true" loading="lazy" />
+              <img src="assets/img/fl-v-b.webp" alt="" aria-hidden="true" loading="lazy" />
+              <img src="assets/img/fl-v-a.webp" alt="" aria-hidden="true" loading="lazy" />
+              <span>Villas</span>
+            </button>
+            {" "}
+            <button type="button" className="panel p2" data-k="townhouses" aria-pressed="false">
+              <img src="assets/img/florence-2.webp" alt="Azizi Florence townhouses with carports and gardens" loading="lazy" className="is-on" />
+              <img src="assets/img/fl-t-2.webp" alt="" aria-hidden="true" loading="lazy" />
+              <img src="assets/img/fl-t-3.webp" alt="" aria-hidden="true" loading="lazy" />
+              <span>Townhouses</span>
+            </button>
+            {" "}
+            <button type="button" className="panel p3 is-active" data-k="masterplan" aria-pressed="true">
+              <img src="assets/img/florence-3.webp" alt="Aerial view of the Azizi Florence masterplan" loading="lazy" className="is-on" />
+              <img src="assets/img/fl-m-comm.webp" alt="" aria-hidden="true" loading="lazy" />
+              <img src="assets/img/fl-m-park.webp" alt="" aria-hidden="true" loading="lazy" />
+              <img src="assets/img/florence-park.webp" alt="" aria-hidden="true" loading="lazy" />
+              <span>Masterplan</span>
+            </button>
+          </div>
+          {" "}
+          <div className="flo__intro" id="floIntro" aria-live="polite">
+            <p className="tag" id="flTag">Off-Plan · Delivery Q3 2029</p>
+            {" "}
+            <p className="kicker" id="flKick">Sharjah's largest masterplan community</p>
+            {" "}
+            <h2 id="flo-h" className="h-big split-words">
+              {"Azizi Florence. "}
+              <em>A world of its own.</em>
+            </h2>
+            {" "}
+            <p id="flP1">Sharjah's largest master-planned community: a destination where nature, family, architecture and a sense of belonging come together to create a life designed for lasting memories.</p>
+            {" "}
+            <p className="muted" id="flP2">
+              {"Spanning "}
+              <b>30 million sq. ft.</b>
+              {", the community is anchored by the "}
+              <b>1.7 million sq. ft. Azizi Bardini Park</b>
+              , along with 100+ world-class amenities and an exceptional collection of apartments, townhouses and villas.
+            </p>
+            {" "}
+            <div className="btn-row">
+              <a className="btn btn--dark magnetic" id="flWa" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20Azizi%20Florence%2C%20Sharjah" target="_blank" rel="noopener">
+                <svg>
+                  <use href="#i-wa" />
+                </svg>
+                {" Enquire on WhatsApp"}
+              </a>
+              {" "}
+              <a className="btn btn--line" href="https://aziziflorence.com" target="_blank" rel="noopener">
+                {"Official site "}
+                <svg>
+                  <use href="#i-arrow" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        {" "}
+        <dl className="flo__stats">
+          <div>
+            <dd>
+              <span data-count="30">0</span>
+              M
+            </dd>
+            <dt>Sq. ft. masterplan</dt>
+          </div>
+          {" "}
+          <div>
+            <dd>
+              <span data-count="10000">0</span>
+              +
+            </dd>
+            <dt>Homes</dt>
+          </div>
+          {" "}
+          <div>
+            <dd>
+              <span data-count="1.7" data-dec="1">0</span>
+              M
+            </dd>
+            <dt>Sq. ft. Bardini Park</dt>
+          </div>
+          {" "}
+          <div>
+            <dd>
+              <span data-count="160000">0</span>
+              +
+            </dd>
+            <dt>Trees & plants</dt>
+          </div>
+          {" "}
+          <div>
+            <dd>
+              <span data-count="100">0</span>
+              +
+            </dd>
+            <dt>Community amenities</dt>
+          </div>
+          {" "}
+          <div>
+            <dd>
+              <span data-count="60">0</span>
+              km
+            </dd>
+            <dt>Sikka pedestrian network</dt>
+          </div>
+        </dl>
+        {" "}
+        <div className="ftabs" id="ftabs">
+          <div className="ftabs__bar" role="tablist" aria-label="Azizi Florence details">
+            <button role="tab" id="ft0" aria-controls="fp0" aria-selected="true" tabIndex="0">Payment plan</button>
+            <button role="tab" id="ft1" aria-controls="fp1" aria-selected="false" tabIndex="-1">Residences</button>
+            <button role="tab" id="ft2" aria-controls="fp2" aria-selected="false" tabIndex="-1">Amenities</button>
+            <button role="tab" id="ft3" aria-controls="fp3" aria-selected="false" tabIndex="-1">Location</button>
+            <button role="tab" id="ft4" aria-controls="fp4" aria-selected="false" tabIndex="-1">Questions</button>
+          </div>
+          {" "}
+          <div className="ftabs__panel" role="tabpanel" id="fp0" aria-labelledby="ft0">
+            <div className="plan">
+              <div className="plan__calc">
+                <div className="plan__top">
+                  <h3 className="plan__h">Pay 30% while it's built, 70% when you get the keys.</h3>
+                  {" "}
+                  <div className="seg" role="group" aria-label="Choose a home type">
+                    <button aria-pressed="true" data-p="2120000">Townhouse</button>
+                    <button aria-pressed="false" data-p="4290000">Villa</button>
+                  </div>
+                </div>
+                {" "}
+                <ol className="tl">
+                  <li>
+                    <i />
+                    <b>Register your interest</b>
+                    <span>Expression of Interest is open now</span>
+                  </li>
+                  {" "}
+                  <li>
+                    <i />
+                    <b>30% during construction</b>
+                    <span>Flexible instalments while it's built</span>
+                  </li>
+                  {" "}
+                  <li>
+                    <i />
+                    <b>70% on handover</b>
+                    <span>Expected in Q3 2029</span>
+                  </li>
+                </ol>
+                {" "}
+                <div className="pbar" id="pbar">
+                  <span className="pbar__a">
+                    <b>30%</b>
+                  </span>
+                  <span className="pbar__b">
+                    <b>70%</b>
+                  </span>
+                </div>
+                {" "}
+                <dl className="pnums">
+                  <div>
+                    <dt>Starting price</dt>
+                    <dd id="pT">AED 2,120,000</dd>
+                  </div>
+                  {" "}
+                  <div>
+                    <dt>During construction</dt>
+                    <dd id="pA">AED 636,000</dd>
+                  </div>
+                  {" "}
+                  <div>
+                    <dt>On handover</dt>
+                    <dd id="pB">AED 1,484,000</dd>
+                  </div>
+                </dl>
+                {" "}
+                <div className="plan__foot">
+                  <span className="ok">
+                    <svg>
+                      <use href="#i-shield" />
+                    </svg>
+                    100% freehold for all nationalities
+                  </span>
+                  {" "}
+                  <span className="ok">
+                    <svg>
+                      <use href="#i-gem" />
+                    </svg>
+                    Golden Visa eligible from AED 2M
+                  </span>
+                  {" "}
+                  <a className="btn btn--gold" href="https://wa.me/971567986455?text=Hello%20SAI%20Properties%2C%20please%20send%20me%20the%20full%20Azizi%20Florence%20payment%20schedule." target="_blank" rel="noopener">
+                    <svg>
+                      <use href="#i-wa" />
+                    </svg>
+                    {" Get the full schedule"}
+                  </a>
+                </div>
+              </div>
+              {" "}
+              <figure className="plan__img">
+                <img id="pImg" src="assets/img/florence-2.webp" alt="Azizi Florence townhouses with carports and gardens" loading="lazy" />
+                <span className="plan__chip">
+                  <b id="pChip">Townhouse</b>
+                  {" from "}
+                  <span id="pFrom">AED 2.12M</span>
+                </span>
+              </figure>
+            </div>
+          </div>
+          {" "}
+          <div className="ftabs__panel" role="tabpanel" id="fp1" aria-labelledby="ft1" hidden>
+            <div className="homes3">
+              <article className="rcard">
+                <div className="rcard__img">
+                  <img src="assets/img/florence-1.webp" alt="Azizi Florence standalone villa" loading="lazy" />
+                  <span className="pill">Golden Visa eligible</span>
+                </div>
+                <div className="rcard__b">
+                  <h4>Villas</h4>
+                  <p className="rcard__beds">4 – 6 Bedrooms</p>
+                  <p className="rcard__price">
+                    <small>From</small>
+                    AED 4,290,000
+                  </p>
+                  <p>Signature G+2 family villas with double height living, internal courtyards, expansive master suites and dual rooftop terraces.</p>
+                  <a className="btn btn--dark" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20villas%20at%20Azizi%20Florence" target="_blank" rel="noopener">
+                    <svg>
+                      <use href="#i-wa" />
+                    </svg>
+                    {" Enquire"}
+                  </a>
+                </div>
+              </article>
+              {" "}
+              <article className="rcard">
+                <div className="rcard__img">
+                  <img src="assets/img/florence-2.webp" alt="Azizi Florence townhouses" loading="lazy" />
+                  <span className="pill">Golden Visa eligible</span>
+                </div>
+                <div className="rcard__b">
+                  <h4>Townhouses</h4>
+                  <p className="rcard__beds">3 – 4 Bedrooms</p>
+                  <p className="rcard__price">
+                    <small>From</small>
+                    AED 2,120,000
+                  </p>
+                  <p>Spacious G+1 townhouses with indoor living, outdoor space and elevated balconies, curated to make everyday life feel lavish.</p>
+                  <a className="btn btn--dark" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20townhouses%20at%20Azizi%20Florence" target="_blank" rel="noopener">
+                    <svg>
+                      <use href="#i-wa" />
+                    </svg>
+                    {" Enquire"}
+                  </a>
+                </div>
+              </article>
+              {" "}
+              <article className="rcard">
+                <div className="rcard__img">
+                  <img src="assets/img/florence-3.webp" alt="Azizi Florence masterplan with apartment buildings" loading="lazy" />
+                </div>
+                <div className="rcard__b">
+                  <h4>Apartments</h4>
+                  <p className="rcard__beds">Studio – 3 Bedrooms</p>
+                  <p className="rcard__price">
+                    <small>From</small>
+                    AED 1,890,000
+                  </p>
+                  <p>Contemporary apartments designed for modern family life with premium finishes and community access.</p>
+                  <a className="btn btn--dark" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20apartments%20at%20Azizi%20Florence" target="_blank" rel="noopener">
+                    <svg>
+                      <use href="#i-wa" />
+                    </svg>
+                    {" Enquire"}
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+          {" "}
+          <div className="ftabs__panel" role="tabpanel" id="fp2" aria-labelledby="ft2" hidden>
+            <div className="amen">
+              <h3>100+ amenities across 3 levels</h3>
+              {" "}
+              <div className="tabs" role="tablist" aria-label="Amenity groups">
+                <button role="tab" aria-selected="true" data-tab="0">Central Park</button>
+                <button role="tab" aria-selected="false" data-tab="1">Cluster Facilities</button>
+                <button role="tab" aria-selected="false" data-tab="2">Community Mall</button>
+              </div>
+              {" "}
+              <ul className="amen__list" id="amenList" />
+            </div>
+          </div>
+          {" "}
+          <div className="ftabs__panel" role="tabpanel" id="fp3" aria-labelledby="ft3" hidden>
+            <div className="conn">
+              <h3>Well connected</h3>
+              {" "}
+              <p className="muted">Set in Um Fanain, Sharjah, directly across Sheikh Mohammed Bin Zayed Road (E311).</p>
+              {" "}
+              <ul>
+                <li>
+                  <svg>
+                    <use href="#i-road" />
+                  </svg>
+                  <span>Sheikh Mohammed Bin Zayed Road</span>
+                  <b>Direct access</b>
+                </li>
+                {" "}
+                <li>
+                  <svg>
+                    <use href="#i-road" />
+                  </svg>
+                  <span>Emirates Road</span>
+                  <b>10 min</b>
+                </li>
+                {" "}
+                <li>
+                  <svg>
+                    <use href="#i-plane" />
+                  </svg>
+                  <span>Sharjah International Airport</span>
+                  <b>10 min</b>
+                </li>
+                {" "}
+                <li>
+                  <svg>
+                    <use href="#i-plane" />
+                  </svg>
+                  <span>Dubai International Airport</span>
+                  <b>20 min</b>
+                </li>
+                {" "}
+                <li>
+                  <svg>
+                    <use href="#i-cap" />
+                  </svg>
+                  <span>University City, Sharjah</span>
+                  <b>10 min</b>
+                </li>
+              </ul>
+            </div>
+          </div>
+          {" "}
+          <div className="ftabs__panel" role="tabpanel" id="fp4" aria-labelledby="ft4" hidden>
+            <div className="faq">
+              <details>
+                <summary>Is Azizi Florence the largest community in Sharjah?</summary>
+                <p>Yes. Spanning 30 million sq. ft., Azizi Florence is the largest lifestyle community in Sharjah, master-planned around a 1.7 million sq. ft. Signature Central Park with 49,000 planned residents.</p>
+              </details>
+              {" "}
+              <details>
+                <summary>What payment plan is available?</summary>
+                <p>30/70 payment plan: 30% during construction and 70% on handover. Townhouses from AED 2.12M, Villas from AED 4.29M. Handover expected Q3 2029.</p>
+              </details>
+              {" "}
+              <details>
+                <summary>Can foreign nationals buy freehold property here?</summary>
+                <p>Yes. Under Sharjah's 2022 ownership reforms, buyers of all nationalities can own on a 100% freehold basis, registered through SRERD.</p>
+              </details>
+              {" "}
+              <details>
+                <summary>Does buying qualify me for a UAE Golden Visa?</summary>
+                <p>Yes. A property purchase of AED 2M or more qualifies for the 10-year UAE Golden Visa. Every townhouse (from AED 2.12M) and villa (from AED 4.29M) qualifies.</p>
+              </details>
+              {" "}
+              <details>
+                <summary>Are there schools and mosques inside?</summary>
+                <p>Yes. On-site school for ~1,000 students, two main Jumma mosques and six cluster mosques are within walking distance.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+        {" "}
+        <p className="src">Content sourced from aziziflorence.com, the official Azizi Developments website.</p>
+      </div>
+    </section>
+  );
+}

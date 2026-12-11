@@ -1,0 +1,126 @@
+export default function About() {
+  return (
+    <section className="about sec" id="about" aria-labelledby="about-h">
+      <svg className="cv cv--dome" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 90V70C300 70 470 0 720 0S1140 70 1440 70V90Z" />
+      </svg>
+      {" "}
+      <div className="wrap">
+        <div className="about__grid">
+          <div className="about__copy">
+            <p className="kicker reveal">Who we are</p>
+            {" "}
+            <h2 id="about-h" className="h-big split-words">
+              {"A decade of UAE property, handled with "}
+              <em>integrity.</em>
+            </h2>
+            {" "}
+            <p className="about__lead reveal">Operating from our office in Port Saeed, Deira, we leverage deep market knowledge and a vast global network to offer unparalleled real estate solutions.</p>
+            {" "}
+            <p className="muted reveal">From finding your first home to building a diversified real estate portfolio, we provide comprehensive services tailored to every stage of your property journey.</p>
+            {" "}
+            <div className="director reveal">
+              <img src="assets/img/vaikunthan.webp" alt="K. Vaikunthan" width="900" height="495" loading="lazy" />
+              {" "}
+              <div className="director__txt">
+                <p className="director__name">K. Vaikunthan</p>
+                {" "}
+                <p className="director__role">Coordinator Director, SAI Properties FZ-LLC</p>
+                {" "}
+                <a className="director__pf" href="https://www.vaikunthan.com/" target="_blank" rel="noopener">
+                  <svg>
+                    <use href="#i-globe" />
+                  </svg>
+                  View portfolio
+                </a>
+              </div>
+              {" "}
+              <div className="director__act">
+                <a href="https://wa.me/971567986455" target="_blank" rel="noopener" aria-label="WhatsApp K. Vaikunthan">
+                  <svg>
+                    <use href="#i-wa" />
+                  </svg>
+                </a>
+                {" "}
+                <a href="tel:+971567986455" aria-label="Call K. Vaikunthan">
+                  <svg>
+                    <use href="#i-phone" />
+                  </svg>
+                </a>
+                {" "}
+                <a href="mailto:saipropertiesfzllc@gmail.com" aria-label="Email K. Vaikunthan">
+                  <svg>
+                    <use href="#i-mail" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            {" "}
+            <dl className="minis">
+              <div>
+                <dd>
+                  <span data-count="200">0</span>
+                  +
+                </dd>
+                <dt>Properties sold</dt>
+              </div>
+              {" "}
+              <div>
+                <dd>
+                  <span data-count="50">0</span>
+                  +
+                </dd>
+                <dt>Luxury projects</dt>
+              </div>
+              {" "}
+              <div>
+                <dd>
+                  <span data-count="500">0</span>
+                  +
+                </dd>
+                <dt>Happy clients</dt>
+              </div>
+            </dl>
+          </div>
+          {" "}
+          <div className="mosaic">
+            <figure className="mo mo--film">
+              <div className="sky__film" id="oval">
+                <video id="ovalVid" src="assets/video/hero.mp4" poster="assets/img/u1.webp" muted loop playsInline preload="metadata" aria-label="Azizi residence film: exterior, living room and bedroom" />
+              </div>
+              {" "}
+              <button className="sky__play" id="ovalPlay">
+                <span>
+                  <svg>
+                    <use href="#i-play" />
+                  </svg>
+                </span>
+                Watch the film
+              </button>
+            </figure>
+            {" "}
+            <figure className="mo mo--img">
+              <img src="assets/img/u3.webp" alt="Bright living room in a Dubai home" loading="lazy" />
+            </figure>
+            {" "}
+            <div className="mo mo--card">
+              <b>
+                <span data-count="10">0</span>
+                +
+              </b>
+              {" "}
+              <p>years helping families and investors buy across the UAE</p>
+              {" "}
+              <a className="mo__link" href="#contact">
+                {"Talk to our team "}
+                <svg>
+                  <use href="#i-arrow" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
