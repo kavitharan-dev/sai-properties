@@ -1,24 +1,34 @@
 export default function IconSprite() {
   return (
-    <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
+    <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true" focusable="false">
       <defs>
-        <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#f4e2b8" />
-          <stop offset=".45" stopColor="#c9a063" />
-          <stop offset="1" stopColor="#8a6230" />
+        <linearGradient id="rbA" x1="0" x2="1">
+          <stop offset="0" stopColor="#0a3fb0" stopOpacity="0" />
+          <stop offset=".55" stopColor="#1f78ff" stopOpacity=".6" />
+          <stop offset="1" stopColor="#6fd0ff" stopOpacity=".35" />
         </linearGradient>
         {" "}
-        <symbol id="mark" viewBox="0 0 64 64">
-          <path d="M8 58V26C8 13 19 4 32 4s24 9 24 22v32" fill="none" stroke="url(#gGold)" strokeWidth="2.4" />
-          {" "}
-          <rect x="18" y="34" width="6" height="24" fill="url(#gGold)" />
-          {" "}
-          <rect x="29" y="16" width="6" height="42" fill="url(#gGold)" />
-          {" "}
-          <rect x="40" y="26" width="6" height="32" fill="url(#gGold)" />
-          {" "}
-          <path d="M32 6v8" stroke="url(#gGold)" strokeWidth="1.6" />
-        </symbol>
+        <linearGradient id="rbB" x1="0" x2="1">
+          <stop offset="0" stopColor="#2f8bff" stopOpacity="0" />
+          <stop offset=".5" stopColor="#3fb4ff" stopOpacity=".32" />
+          <stop offset="1" stopColor="#2f8bff" stopOpacity="0" />
+        </linearGradient>
+        {" "}
+        <linearGradient id="rbL" x1="0" x2="1">
+          <stop offset="0" stopColor="#7fd0ff" stopOpacity="0" />
+          <stop offset=".5" stopColor="#9fdcff" />
+          <stop offset="1" stopColor="#7fd0ff" stopOpacity=".3" />
+        </linearGradient>
+        {" "}
+        <linearGradient id="rbG" x1="0" x2="1">
+          <stop offset="0" stopColor="#c9a46a" stopOpacity="0" />
+          <stop offset=".45" stopColor="#f1dfb8" />
+          <stop offset="1" stopColor="#c9a46a" stopOpacity=".25" />
+        </linearGradient>
+        {" "}
+        <filter id="rbGlow" x="-5%" y="-60%" width="110%" height="220%">
+          <feGaussianBlur stdDeviation="6" />
+        </filter>
       </defs>
     </svg>
   );

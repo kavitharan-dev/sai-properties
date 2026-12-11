@@ -2222,3 +2222,28 @@ body{--tone:#faf7f2;background-color:var(--tone);transition:background-color 1.1
 #about,#updates{background:radial-gradient(70% 60% at 12% 0%,rgba(47,139,255,.22),transparent 62%),radial-gradient(60% 50% at 100% 100%,rgba(63,180,255,.12),transparent 60%),linear-gradient(165deg,#06102a,#03060d)!important}
 #contact{background:radial-gradient(80% 60% at 20% 0%,rgba(47,139,255,.24),transparent 62%),radial-gradient(60% 50% at 100% 100%,rgba(63,180,255,.1),transparent 60%),#03060d!important}
 #services .opanel{background:radial-gradient(90% 70% at 0% 0%,rgba(47,139,255,.22),transparent 60%),#0b1220!important;border:1px solid rgba(90,150,255,.22)}
+
+/* ===== v42 liquid glass ribbons + footer brand lockup ===== */
+#about,#contact{position:relative;overflow-x:clip}
+.footer{position:relative;overflow:hidden}
+#about>.wrap,#contact>.wrap,.footer>.wrap{position:relative;z-index:1}
+.ribbon{position:absolute;left:-6%;width:112%;height:62%;bottom:-4%;z-index:0;pointer-events:none;overflow:visible}
+.ribbon--flip{transform:scaleX(-1);bottom:-6%;height:52%;opacity:.7}
+.ribbon--top{bottom:2%;height:58%;opacity:.95}
+.ribbon__a{animation:rbDrift 16s ease-in-out infinite alternate;transform-origin:50% 70%}
+.ribbon__b{animation:rbDrift 22s ease-in-out infinite alternate-reverse;transform-origin:50% 70%}
+@keyframes rbDrift{0%{transform:translateX(-2.5%) scaleY(.96)}100%{transform:translateX(2.5%) scaleY(1.05)}}
+@media (prefers-reduced-motion:reduce){.ribbon__a,.ribbon__b{animation:none}}
+@media (max-width:640px){.ribbon{height:34%;width:180%;left:-40%}.ribbon--top{height:30%;bottom:6%}}
+
+/* footer logo matches the header lockup */
+.footer .nav__logo b{font:600 17px "Cormorant Garamond",Georgia,serif!important;letter-spacing:.22em;color:#fff}
+.footer .nav__logo small,.nav__logo small,.mast.is-light .nav__logo small{color:#c9a46a!important;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+
+/* watermark lockup: mark, wordmark, sub-line */
+.fbrand{display:flex;flex-direction:column;align-items:center;margin:clamp(46px,5vw,76px) 0 26px;position:relative;z-index:1}
+.fbrand__mark{width:clamp(40px,4vw,58px);height:auto;color:#c9a46a;margin-bottom:clamp(8px,1vw,14px);filter:drop-shadow(0 0 18px rgba(201,164,106,.35))}
+.fbrand .fwater{margin:clamp(-64px,-4.4vw,-12px) 0 0}
+.fbrand__sub{margin-top:10px;font:600 clamp(10px,1vw,13px) "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:rgba(230,207,159,.75)}
+.fw__w--shine{opacity:.9;mix-blend-mode:screen}
+.fw__w--front{opacity:.95}

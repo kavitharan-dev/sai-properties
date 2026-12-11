@@ -1,11 +1,12 @@
 import { useEffect } from 'react';
 import { initSite } from './site/initSite.js';
-import Preloader from './components/Preloader.jsx';
 import IconSprite from './components/IconSprite.jsx';
+import Preloader from './components/Preloader.jsx';
+import IconSprite2 from './components/IconSprite2.jsx';
 import Cursor from './components/Cursor.jsx';
 import SiteHeader from './components/SiteHeader.jsx';
 import MobileMenu from './components/MobileMenu.jsx';
-import IconSprite2 from './components/IconSprite2.jsx';
+import IconSprite22 from './components/IconSprite22.jsx';
 import Hero from './components/Hero.jsx';
 import WhyChoose from './components/WhyChoose.jsx';
 import About from './components/About.jsx';
@@ -33,12 +34,13 @@ export default function App() {
   useEffect(() => { initSite(); }, []);
   return (
     <>
-      <Preloader />
       <IconSprite />
+      <Preloader />
+      <IconSprite2 />
       <Cursor />
       <SiteHeader />
       <MobileMenu />
-      <IconSprite2 />
+      <IconSprite22 />
       <main>
         <Hero />
         <WhyChoose />

@@ -16,7 +16,7 @@ export default function OceanBand() {
         <svg className="owater" viewBox="0 0 1200 190">
           <defs>
             <clipPath id="obClip">
-              <text x="600" y="150" textAnchor="middle" fontFamily="Cormorant Garamond, Georgia, serif" fontWeight="600" fontSize="138" letterSpacing="2">SAI PROPERTIES</text>
+              <text x="600" y="150" textAnchor="middle" fontFamily="Cormorant Garamond, Georgia, serif" fontWeight="600" fontSize="112" letterSpacing="24" textLength="1140" lengthAdjust="spacing">SAI PROPERTIES</text>
             </clipPath>
             {" "}
             <linearGradient id="obDeep" x1="0" y1="0" x2="0" y2="1">
@@ -36,7 +36,7 @@ export default function OceanBand() {
             </linearGradient>
           </defs>
           {" "}
-          <text className="ob__ghost" x="600" y="150" textAnchor="middle" fontFamily="Cormorant Garamond, Georgia, serif" fontWeight="600" fontSize="138" letterSpacing="2">SAI PROPERTIES</text>
+          <text className="ob__ghost" x="600" y="150" textAnchor="middle" fontFamily="Cormorant Garamond, Georgia, serif" fontWeight="600" fontSize="112" letterSpacing="24" textLength="1140" lengthAdjust="spacing">SAI PROPERTIES</text>
           {" "}
           <g clipPath="url(#obClip)">
             <g className="ob__level">
