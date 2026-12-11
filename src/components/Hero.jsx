@@ -78,18 +78,13 @@ export default function Hero() {
           <p className="lead">Residential and commercial property across the UAE, from off-plan Azizi launches to ready homes on Palm Jumeirah. Apartments from AED 538,000.</p>
           {" "}
           <div className="btn-row">
-            <a className="btn btn--gold magnetic" href="#projects">
-              {"Explore projects "}
-              <svg>
-                <use href="#i-arrow" />
-              </svg>
-            </a>
-            {" "}
-            <a className="btn btn--ghost magnetic" href="https://wa.me/971567986455" target="_blank" rel="noopener">
-              <svg>
-                <use href="#i-wa" />
-              </svg>
-              {" Chat on WhatsApp"}
+            <a className="btn btn--gold btn--hero magnetic" href="#projects">
+              <span>Explore projects</span>
+              <i className="btn__chip" aria-hidden="true">
+                <svg>
+                  <use href="#i-arrow" />
+                </svg>
+              </i>
             </a>
           </div>
         </div>
@@ -128,11 +123,13 @@ export default function Hero() {
             <br />
             <em className="gold-text">Live better.</em>
           </h2>
-          <a className="btn btn--gold magnetic" href="#contact">
-            {"Book a viewing "}
-            <svg>
-              <use href="#i-arrow" />
-            </svg>
+          <a className="btn btn--gold btn--hero magnetic" href="#contact">
+            <span>Book a viewing</span>
+            <i className="btn__chip" aria-hidden="true">
+              <svg>
+                <use href="#i-arrow" />
+              </svg>
+            </i>
           </a>
         </div>
         {" "}
