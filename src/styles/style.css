@@ -2247,3 +2247,9 @@ body{--tone:#faf7f2;background-color:var(--tone);transition:background-color 1.1
 .fbrand__sub{margin-top:10px;font:600 clamp(10px,1vw,13px) "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:rgba(230,207,159,.75)}
 .fw__w--shine{opacity:.9;mix-blend-mode:screen}
 .fw__w--front{opacity:.95}
+
+/* v43 brighter hero scenes: lighter shade, text keeps a soft shadow */
+.journey__shade{background:linear-gradient(90deg,rgba(3,6,13,.62) 0%,rgba(3,6,13,.28) 38%,rgba(3,6,13,0) 62%),linear-gradient(0deg,rgba(3,6,13,.55),transparent 34%),linear-gradient(180deg,rgba(3,6,13,.38),transparent 16%)}
+.jtext .h-hero,.jtext .h-scene{text-shadow:0 2px 24px rgba(3,6,13,.55),0 1px 3px rgba(3,6,13,.4)}
+.jtext .lead,.jtext .eyebrow{text-shadow:0 1px 14px rgba(3,6,13,.7)}
+.scene img{filter:saturate(1.06) contrast(1.03)}

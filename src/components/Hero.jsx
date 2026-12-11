@@ -9,7 +9,7 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene" data-level="24" data-name="The Waterfront">
-          <img src="assets/img/azizi-2.jpg" alt="Azizi waterfront community with dancing fountains and a crystal lagoon" decoding="async" width="2048" height="2048" />
+          <img src="assets/img/hero-waterfront.webp" alt="Curved white residential towers beside a turquoise lagoon and beach at golden hour, Dubai skyline behind" decoding="async" width="1672" height="941" />
           {" "}
           <span className="hot" style={{ "--x": "46%", "--y": "58%" }}>
             <i />
@@ -23,7 +23,7 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene scene--time" data-level="48" data-name="The Residence">
-          <img src="assets/img/u3.webp" alt="Bright open-plan living and dining room with tall windows" decoding="async" width="1920" height="1280" />
+          <img src="assets/img/hero-residence.webp" alt="Penthouse living room with gold ring chandeliers and a view of the Dubai skyline at dusk" decoding="async" width="1672" height="941" />
           {" "}
           <span className="hot" style={{ "--x": "28%", "--y": "44%" }}>
             <i />
@@ -46,7 +46,7 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene" data-level="96" data-name="Private Villas">
-          <img src="assets/img/u6.webp" alt="White contemporary villa with a private pool and garden" decoding="async" width="1920" height="1281" />
+          <img src="assets/img/hero-villas.webp" alt="Modern two-storey villa with glass walls and an infinity pool at blue hour" decoding="async" width="1672" height="941" />
           {" "}
           <span className="hot" style={{ "--x": "52%", "--y": "70%" }}>
             <i />
@@ -60,7 +60,7 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene" data-level="131" data-name="Sky Level">
-          <img src="assets/img/u2.webp" alt="Sheikh Zayed Road towers lit up at night" decoding="async" width="1920" height="2880" style={{ objectPosition: "50% 30%" }} />
+          <img src="assets/img/hero-sky.webp" alt="Sheikh Zayed Road towers and light trails at night" decoding="async" width="1672" height="941" />
         </div>
         {" "}
         <div className="journey__shade" />
