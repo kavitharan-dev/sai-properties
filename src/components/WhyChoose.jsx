@@ -1,6 +1,32 @@
 export default function WhyChoose() {
   return (
     <section className="start" id="start" aria-labelledby="start-h">
+      <svg className="ribbon ribbon--light ribbon--deep ribbon--st1" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <g className="ribbon__a">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170L1440,330C1200,320 1040,460 820,480C580,500 360,420 0,520Z" fill="url(#rbA)" opacity=".5" />
+          <path d="M0,480C260,430 480,380 700,410C920,440 1120,330 1440,290L1440,360C1160,380 960,500 720,500C480,500 280,470 0,540Z" fill="url(#rbB)" />
+        </g>
+        <g className="ribbon__b">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="#2f8bff" strokeWidth="10" opacity=".5" filter="url(#rbGlow)" />
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="url(#rbL)" strokeWidth="1.4" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="#c9a46a" strokeWidth="8" opacity=".35" filter="url(#rbGlow)" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="url(#rbG)" strokeWidth="1.6" />
+        </g>
+      </svg>
+      {" "}
+      <svg className="ribbon ribbon--light ribbon--deep ribbon--st2" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <g className="ribbon__a">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170L1440,330C1200,320 1040,460 820,480C580,500 360,420 0,520Z" fill="url(#rbA)" opacity=".5" />
+          <path d="M0,480C260,430 480,380 700,410C920,440 1120,330 1440,290L1440,360C1160,380 960,500 720,500C480,500 280,470 0,540Z" fill="url(#rbB)" />
+        </g>
+        <g className="ribbon__b">
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="#2f8bff" strokeWidth="10" opacity=".5" filter="url(#rbGlow)" />
+          <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="url(#rbL)" strokeWidth="1.4" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="#c9a46a" strokeWidth="8" opacity=".35" filter="url(#rbGlow)" />
+          <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="url(#rbG)" strokeWidth="1.6" />
+        </g>
+      </svg>
+      {" "}
       <svg className="wave-top" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 100V52C170 14 350 2 560 32s430 58 640 28c100-14 170-34 240-52V100z" />
       </svg>

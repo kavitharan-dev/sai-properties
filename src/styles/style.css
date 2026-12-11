@@ -2271,3 +2271,20 @@ body{--tone:#faf7f2;background-color:var(--tone);transition:background-color 1.1
 @media (max-width:640px){.ribbon--fl1{height:30%;top:4%}.ribbon--fl2{height:26%}}
 .oband__card{width:min(940px,92vw)!important}
 @media (max-width:640px){.oband__card{width:94vw!important;padding:0 6px!important}}
+
+/* v45 band: gold letters, dark-blue liquid inside */
+.ob__ghost{fill:url(#obGreen)!important;stroke:#8f6b33!important;stroke-width:.8!important}
+.ob__w--back{opacity:.9}
+.ob__b{fill:rgba(230,207,159,.75)}
+.oband .owater{filter:drop-shadow(0 8px 18px rgba(12,26,54,.28))}
+
+/* v45 Why choose: deeper blue liquid waves */
+.start{overflow-x:clip;background:radial-gradient(60% 50% at 100% 0%,rgba(47,139,255,.12),transparent 60%),radial-gradient(50% 45% at 0% 70%,rgba(201,164,106,.14),transparent 60%),linear-gradient(180deg,#f6f8fc,#eef2f7)!important}
+.start>.wrap{position:relative;z-index:1}
+.ribbon--deep{opacity:.85}
+.ribbon--deep .ribbon__a path:first-child{opacity:.85}
+.ribbon--st1{top:18%;bottom:auto;height:58%}
+.ribbon--st2{transform:scaleX(-1);bottom:-4%;height:44%;opacity:.7}
+.ribbon--st2 .ribbon__a{animation-duration:19s}
+@media (max-width:640px){.ribbon--st1{height:26%;top:30%}.ribbon--st2{height:22%}}
+.ribbon--deep{opacity:.95;filter:saturate(1.35) brightness(.62)}

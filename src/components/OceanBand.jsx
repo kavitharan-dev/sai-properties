@@ -21,19 +21,20 @@ export default function OceanBand() {
               </clipPath>
               {" "}
               <linearGradient id="obDeep" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#4f9fe0" />
-                <stop offset=".5" stopColor="#2463a8" />
-                <stop offset="1" stopColor="#16427a" />
+                <stop offset="0" stopColor="#1d4f9e" />
+                <stop offset=".45" stopColor="#0f2a5c" />
+                <stop offset="1" stopColor="#060d1f" />
               </linearGradient>
               {" "}
               <linearGradient id="obGreen" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#3cbca6" />
-                <stop offset="1" stopColor="#0f7a70" />
+                <stop offset="0" stopColor="#f6e7c4" />
+                <stop offset=".5" stopColor="#d9b77a" />
+                <stop offset="1" stopColor="#a87d3e" />
               </linearGradient>
               {" "}
               <linearGradient id="obLight" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#cfe8ff" />
-                <stop offset="1" stopColor="#6fb0ea" />
+                <stop offset="0" stopColor="#5a8fd6" />
+                <stop offset="1" stopColor="#1d4f9e" />
               </linearGradient>
             </defs>
             {" "}
